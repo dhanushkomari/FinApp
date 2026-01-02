@@ -1,0 +1,2 @@
+# FinApp
+Fintech Learning Project
